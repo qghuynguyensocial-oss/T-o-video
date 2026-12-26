@@ -1,0 +1,14 @@
+name: Test the launch storyboard
+on: workflow_dispatch
+permissions: {}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: wondercraft-tycoon/wondercraft-release-video@36a079ce28ee92695182d3b18bdde8412049fc2b # v1.0.0
+        with:
+          product_name: Acme Tasks
+          release_tag: v1.0.0
+          release_notes: |
+            - Shared boards for teams
+            - Faster search
